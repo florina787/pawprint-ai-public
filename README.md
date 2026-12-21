@@ -1,7 +1,7 @@
 # PAWPRINT AI: public website
 
 This is the public web front end of **PAWPRINT AI**, a demonstration platform for transparent, evidence-backed
-fundraising for animal rescue in Malaysia. It was built for the Kaggle competition *PetFinder.my – AI Fur Good*.
+fundraising for animal rescue. It was built for the Kaggle competition *PetFinder.my – AI Fur Good*.
 
 - **Website:** https://florina787.github.io/pawprint-ai-public/
 - **API:** the website calls the PAWPRINT API on Google Cloud Run (https://pawprint-42449031974.asia-southeast1.run.app).
